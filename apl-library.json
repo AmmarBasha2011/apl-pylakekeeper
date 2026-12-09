@@ -1,20 +1,20 @@
 {
-  "name": "pylakekeeper",
-  "package": "pylakekeeper",
-  "version": "1.0.0",
-  "title": "مكتبة pylakekeeper — مكتبة pylakekeeper للغة APL للغة APL",
-  "description": "مكتبة pylakekeeper للغة APL. كلمات عربية للغة APL تلف حزمة pylakekeeper.",
-  "entry": "pylakekeeper_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylakekeeper"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylakekeeper"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylakekeeper"
+ "name": "pylakekeeper",
+ "package": "pylakekeeper",
+ "version": "1.0.0",
+ "title": "مكتبة pylakekeeper للغة APL",
+ "description": "مكتبة pylakekeeper للغة APL. كلمات عربية للغة APL تلف حزمة pylakekeeper.",
+ "entry": "pylakekeeper_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylakekeeper"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylakekeeper"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylakekeeper"
 }
