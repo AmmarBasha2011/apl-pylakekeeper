@@ -3,7 +3,7 @@
  "package": "pylakekeeper",
  "version": "1.0.0",
  "title": "مكتبة pylakekeeper للغة APL",
- "description": "مكتبة pylakekeeper للغة APL. كلمات عربية للغة APL تلف حزمة pylakekeeper.",
+ "description": "إدارة كتالوجات بحيرات البيانات بأسماء عربية: المصادقة والوكلاء والمهارات.",
  "entry": "pylakekeeper_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
